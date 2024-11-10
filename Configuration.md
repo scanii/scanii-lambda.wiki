@@ -8,3 +8,4 @@ These configuration items can be over written via environment variables, here's 
 1. CALLBACK_URL - the callback used when submitting content for processing, this is normally automatically configured for you during setup
 1. MAX_ATTEMPTS - the maximum number of API call attempts that should be made if a failure is encountered. Setting this to 1 effectively disable retries
 1. MAX_ATTEMPT_DELAY_MSEC - the maximum amount of time we should wait between tries. This is a theoretical maximum since we actually multiply this by a random number between 0-1 to get the actual wait. 
+1. SIGNED_URL_DURATION - the amount of time signed URLs will be valid for
